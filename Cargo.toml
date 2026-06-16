@@ -30,6 +30,9 @@ dotenv = "0.15"
 # Regular expressions for text analysis
 regex = "1.10"
 
+# URL encoding for API queries
+urlencoding = "2.1"
+
 # Logging and tracing
 tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
